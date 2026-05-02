@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>E-Commerce Product Page</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <div class="product-card">
+
+    <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff"
+         alt="Shoes">
+
+    <div class="product-info">
+
+      <h1>Running Shoes</h1>
+
+      <p class="description">
+        Comfortable and stylish running shoes for daily use.
+      </p>
+
+      <h2>₹1999</h2>
+
+      <div class="rating">
+        ⭐⭐⭐⭐⭐
+      </div>
+
+      <div class="quantity-box">
+        <button onclick="decreaseQty()">-</button>
+
+        <span id="quantity">1</span>
+
+        <button onclick="increaseQty()">+</button>
+      </div>
+
+      <button class="cart-btn" onclick="addToCart()">
+        Add to Cart
+      </button>
+
+      <p id="cart-message"></p>
+
+    </div>
+
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

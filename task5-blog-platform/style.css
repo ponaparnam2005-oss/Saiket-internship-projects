@@ -1,0 +1,90 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial;
+}
+
+body{
+  background:#f4f4f4;
+  padding:40px;
+}
+
+.container{
+  max-width:900px;
+  margin:auto;
+}
+
+h1{
+  text-align:center;
+  margin-bottom:30px;
+  color:#6c63ff;
+}
+
+.blog-form{
+  background:white;
+  padding:25px;
+  border-radius:15px;
+  box-shadow:0 4px 10px rgba(0,0,0,0.1);
+  margin-bottom:30px;
+}
+
+.blog-form input,
+.blog-form textarea{
+  width:100%;
+  padding:12px;
+  margin-bottom:20px;
+  border:1px solid #ccc;
+  border-radius:8px;
+}
+
+.blog-form textarea{
+  height:150px;
+  resize:none;
+}
+
+.blog-form button{
+  background:#6c63ff;
+  color:white;
+  border:none;
+  padding:12px 25px;
+  border-radius:8px;
+  cursor:pointer;
+}
+
+.blog-form button:hover{
+  background:#574bdb;
+}
+
+.blog-card{
+  background:white;
+  padding:25px;
+  border-radius:15px;
+  box-shadow:0 4px 10px rgba(0,0,0,0.1);
+  margin-bottom:20px;
+}
+
+.blog-card h2{
+  margin-bottom:15px;
+}
+
+.blog-card p{
+  margin-bottom:20px;
+  line-height:1.6;
+}
+
+.delete-btn{
+  background:red;
+  color:white;
+  border:none;
+  padding:10px 20px;
+  border-radius:8px;
+  cursor:pointer;
+}
+
+@media(max-width:768px){
+
+  body{
+    padding:20px;
+  }
+}
